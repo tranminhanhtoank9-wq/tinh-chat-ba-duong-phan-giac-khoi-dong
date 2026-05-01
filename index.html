@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hoạt động 1: Khởi động và Khám phá</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- KaTeX for Math rendering -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/katex.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/katex@0.16.8/dist/contrib/auto-render.min.js"></script>
+    <script>
+        document.addEventListener("DOMContentLoaded", function() {
+            renderMathInElement(document.body, {
+                delimiters: [
+                    {left: '\\(', right: '\\)', display: false},
+                    {left: '\\[', right: '\\]', display: true}
+                ]
+            });
+        });
+    </script>
+
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background-color: #ffffff;
+        }
+        .math-text {
+            font-size: 1.15em;
+        }
+    </style>
+</head>
+<body class="min-h-screen p-4 md:p-8 flex justify-center">
+
+    <div class="max-w-4xl w-full">
+        
+        <!-- Header -->
+        <h1 class="text-3xl md:text-4xl font-bold text-slate-800 mb-6">
+            Hoạt động 1: Khởi động và Khám phá
+        </h1>
+
+        <!-- Instructions -->
+        <p class="text-slate-700 italic text-lg mb-2">
+            Các nhóm thảo luận và chứng minh các bài toán sau trong 7 phút.
+        </p>
+        <p class="text-slate-500 text-base mb-8">
+            (Cá nhân suy nghĩ 3p - Nhóm thảo luận 4p).
+        </p>
+
+        <!-- Problem Statement -->
+        <p class="text-slate-800 math-text text-xl mb-10 leading-relaxed">
+            Cho \(\Delta ABC\) nhọn. Hai tia phân giác của góc B và góc C cắt nhau tại điểm I. Kẻ \(IH \perp AB, IK \perp AC, IL \perp BC\).
+        </p>
+
+        <!-- Geometric Figure (SVG) -->
+        <div class="flex justify-center mb-12 overflow-visible">
+            <svg viewBox="0 0 400 250" xmlns="http://www.w3.org/2000/svg" class="select-none w-full max-w-[600px] h-auto">
+                <!-- Right angle markers -->
+                <!-- H -->
+                <polygon points="170,98 176.5,90.4 184,97 177.5,104.6" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-linejoin="round"/>
+                <!-- K -->
+                <polygon points="266,101 260,93 252,99 258,107" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-linejoin="round"/>
+                <!-- L -->
+                <polygon points="216,200 206,200 206,190 216,190" fill="#dcfce7" stroke="#16a34a" stroke-width="1.5" stroke-linejoin="round"/>
+
+                <!-- Red Perpendicular Lines -->
+                <line x1="216" y1="138" x2="170" y2="98" stroke="#ef4444" stroke-width="1.5" />
+                <line x1="216" y1="138" x2="266" y2="101" stroke="#ef4444" stroke-width="1.5" />
+                <line x1="216" y1="138" x2="216" y2="200" stroke="#ef4444" stroke-width="1.5" />
+
+                <!-- Angle Bisectors -->
+                <line x1="80" y1="200" x2="216" y2="138" stroke="#334155" stroke-width="1.5" />
+                <line x1="340" y1="200" x2="216" y2="138" stroke="#334155" stroke-width="1.5" />
+                <line x1="220" y1="40" x2="216" y2="138" stroke="#3b82f6" stroke-width="1.5" />
+
+                <!-- Triangle ABC -->
+                <polygon points="220,40 80,200 340,200" fill="none" stroke="#334155" stroke-width="1.5" stroke-linejoin="round" />
+
+                <!-- Arcs and Ticks at B -->
+                <path d="M 110 200 A 30 30 0 0 0 107.3 187.7" fill="none" stroke="#334155" stroke-width="1.5" />
+                <path d="M 107.3 187.7 A 30 30 0 0 0 99.7 177.4" fill="none" stroke="#334155" stroke-width="1.5" />
+                <line x1="106.4" y1="194.3" x2="112.2" y2="193" stroke="#334155" stroke-width="1.5" />
+                <line x1="101.7" y1="183.9" x2="106.5" y2="180.3" stroke="#334155" stroke-width="1.5" />
+
+                <!-- Arcs at C -->
+                <path d="M 313.2 186.6 A 30 30 0 0 0 310 200" fill="none" stroke="#334155" stroke-width="1.5" />
+                <path d="M 308.7 184.4 A 35 35 0 0 0 305 200" fill="none" stroke="#334155" stroke-width="1.5" />
+                <path d="M 322 176 A 30 30 0 0 0 313.2 186.6" fill="none" stroke="#334155" stroke-width="1.5" />
+                <path d="M 319 172 A 35 35 0 0 0 308.7 184.4" fill="none" stroke="#334155" stroke-width="1.5" />
+
+                <!-- Points -->
+                <circle cx="220" cy="40" r="3.5" fill="#3b82f6" /> <!-- A -->
+                <circle cx="80" cy="200" r="3.5" fill="#3b82f6" /> <!-- B -->
+                <circle cx="340" cy="200" r="3.5" fill="#3b82f6" /> <!-- C -->
+                <circle cx="216" cy="138" r="2.5" fill="#334155" /> <!-- I -->
+                <circle cx="170" cy="98" r="2.5" fill="#334155" /> <!-- H -->
+                <circle cx="266" cy="101" r="2.5" fill="#334155" /> <!-- K -->
+                <circle cx="216" cy="200" r="2.5" fill="#334155" /> <!-- L -->
+
+                <!-- Labels -->
+                <text x="220" y="30" fill="#3b82f6" font-size="18" font-family="Arial" font-weight="bold" text-anchor="middle">A</text>
+                <text x="65" y="215" fill="#3b82f6" font-size="18" font-family="Arial" font-weight="bold" text-anchor="middle">B</text>
+                <text x="355" y="215" fill="#3b82f6" font-size="18" font-family="Arial" font-weight="bold" text-anchor="middle">C</text>
+                
+                <text x="206" y="158" fill="#475569" font-size="16" font-family="Arial" text-anchor="middle">I</text>
+                <text x="155" y="90" fill="#475569" font-size="16" font-family="Arial" text-anchor="middle">H</text>
+                <text x="285" y="90" fill="#475569" font-size="16" font-family="Arial" text-anchor="middle">K</text>
+                <text x="226" y="222" fill="#475569" font-size="16" font-family="Arial" text-anchor="middle">L</text>
+
+                <!-- Angle Numbers -->
+                <text x="110" y="180" fill="#475569" font-size="13" font-family="Arial">1</text>
+                <text x="120" y="196" fill="#475569" font-size="13" font-family="Arial">2</text>
+                
+                <text x="306" y="176" fill="#475569" font-size="13" font-family="Arial">2</text>
+                <text x="296" y="194" fill="#475569" font-size="13" font-family="Arial">1</text>
+                
+                <text x="207" y="77" fill="#475569" font-size="13" font-family="Arial">1</text>
+                <text x="227" y="77" fill="#475569" font-size="13" font-family="Arial">2</text>
+            </svg>
+        </div>
+
+        <!-- Tasks Group -->
+        <div class="space-y-8">
+            <!-- Group 1 -->
+            <div class="bg-blue-50 border border-blue-200 rounded-3xl p-6 md:p-8 shadow-sm">
+                <div class="inline-block bg-blue-600 text-white font-bold px-4 py-1.5 rounded-xl text-base mb-5 shadow-sm">
+                    N1&2&3&4)
+                </div>
+                <p class="text-slate-800 math-text text-xl mb-4">
+                    Chứng minh rằng: \(\Delta IBH = \Delta IBL\). Từ đó suy ra: \(IH = IL\).
+                </p>
+                <p class="text-slate-800 math-text text-xl mb-6">
+                    Chứng minh rằng: \(\Delta ICK = \Delta ICL\). Từ đó suy ra: \(IK = IL\).
+                </p>
+                <div class="bg-white p-5 rounded-2xl border border-blue-100 shadow-sm">
+                    <p class="text-slate-800 math-text text-xl">
+                        Từ đó có thể kết luận gì về <strong class="text-blue-700">độ dài IH và IK và IL</strong>?
+                    </p>
+                </div>
+            </div>
+
+            <!-- Group 2 -->
+            <div class="bg-teal-50 border border-teal-200 rounded-3xl p-6 md:p-8 shadow-sm">
+                <div class="inline-block bg-teal-600 text-white font-bold px-4 py-1.5 rounded-xl text-base mb-5 shadow-sm">
+                    N5&6&7&8)
+                </div>
+                <p class="text-slate-800 math-text text-xl leading-relaxed">
+                    <span class="italic text-slate-500 text-base block mb-3">(Sử dụng kết đã chứng minh ở các câu trên để tiếp tục chứng minh)</span>
+                    Nối A với I. Hãy chứng minh AI là tia phân giác của góc A.
+                </p>
+            </div>
+        </div>
+
+    </div>
+
+</body>
+</html>
